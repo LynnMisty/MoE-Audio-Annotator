@@ -1,0 +1,6 @@
+dataset/**
+!dataset/
+!dataset/clips/
+!dataset/raw_audios/
+!dataset/labeled_results/
+!dataset/**/.gitkeep
